@@ -6,7 +6,9 @@
 
 ### DESCRIPTION
 Decrement a variable by one.  
-If one bound is specified, the other one is set to zero by default, and the variable will iterate within the boundaries.  
+
+If bounds are specified, switch to modular arithmetic, and the variable will iterate within the boundaries.  
+The second bound is set to zero if not given.  
 An unset variable will be set to the greatest bound if the last one is defined.  
 
 ### OPTIONS
