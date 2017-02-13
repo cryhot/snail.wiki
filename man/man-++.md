@@ -13,3 +13,6 @@ An unset variable will be set to the least bound if the last one is defined.
 _`VAR`_ : the incremented variable
 
 _`MIN`_,_`MAX`_ : range boundaries (order does not matter)
+
+### SEE ALSO
+[[<code>--</code>|man-‐‐]]
