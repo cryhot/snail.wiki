@@ -2,7 +2,7 @@
 `track` - pause the script until the file is modified
 
 ### SYNOPSIS
-<code>track [-a] <em>FILE</em> [...]</code>
+<code>track [-t/-T <em>TIMEOUT</em>] [-o/-a] <em>FILE</em> [...]</code>
 
 ### DESCRIPTION
 Pause the script until the file is modified. Modification is deduced from modification time.  
@@ -15,3 +15,7 @@ _`FILE`_ : the file(s) to track
 `-o`, `--or` : only one modification is needed (default behavior)
 
 `-a`, `--and` : every file must be modified
+
+`-t`, `--timeout` _`TIMEOUT`_ : if the time is up, resume the script and return 255, so a real modification can be detected with a `if`
+
+`-T`, `--delay` _`TIMEOUT`_ : same as -t, but do nothing until TIMEOUT is up
