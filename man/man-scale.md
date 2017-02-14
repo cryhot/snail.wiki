@@ -11,4 +11,4 @@ Runs in the background.
 ### OPTIONS
 _`VAR`_ : the controled variable
 
-_`MIN`_,_`MAX`_ : scale boundaries (order does not matter)
+_`MIN`_, _`MAX`_ : scale boundaries (order does not matter)

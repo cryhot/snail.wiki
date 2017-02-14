@@ -14,7 +14,7 @@ An unset variable will be set to the greatest bound if the last one is defined.
 ### OPTIONS
 _`VAR`_ : the decremented variable
 
-_`MIN`_,_`MAX`_ : range boundaries (order does not matter)
+_`MIN`_, _`MAX`_ : range boundaries (order does not matter)
 
 ### SEE ALSO
 [[<code>++</code>|man-++]]

@@ -2,7 +2,7 @@
 `mill` - run a command in loop
 
 ### SYNOPSIS
-<code>mill [-p <em>PERIOD</em>] <em>COMMAND</em></code>
+<code>mill [-p <em>PERIOD</em>] <em>COMMAND</em>...</code>
 
 ### DESCRIPTION
 Run a command in loop.  
