@@ -2,8 +2,6 @@
 `mill` - run a command in loop
 
 ### SYNOPSIS
-mill [-p PERIOD|-i] [-q|-b|-B] [-T TIMEOUT] [-C CONDITION] COMMAND...
-
 <code>mill [-p <em>PERIOD</em>|-i] [-q|-b|-B] [-T <em>TIMEOUT</em>] [-C <em>CONDITION</em>] <em>COMMAND</em>...</code>
 
 ### DESCRIPTION
@@ -24,7 +22,7 @@ _`COMMAND`_ : the command(s) to execute
 
 `-T`, `--timeout` _`TIMEOUT`_ : if the time is up since the beginning of the cycle, go to the next cycle
 
-`-C`, `--condition` _`CONDITION`_ : if this command succeeds, go to the next cycle; this command can be used to set arbitrary latency 
+`-C`, `--condition` _`CONDITION`_ : if this command succeeds, go to the next cycle; this command can be used to set arbitrary latency
 
 `-q`, `--quiet` : output only the COMMAND output (default if session is not interactive)
 
