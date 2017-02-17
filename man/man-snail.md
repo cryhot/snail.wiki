@@ -32,7 +32,7 @@ mill snail
 
 mill 'snail % $((($(tput cols)-19)/2))'
 
-mill -p 0.2 '++ F 1 || ++ X -19 $(tput cols); snail $F $X'
+mill -b -p 0.2 '++ F 1 || ++ X -19 $(tput cols); snail $F $X'
 
 mill -i -C 'track *.java' 'javac *.java; snail'
 # the snail moves each time the files are compiled
