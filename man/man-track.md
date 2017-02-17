@@ -2,7 +2,7 @@
 `track` - pause the script until the file is modified
 
 ### SYNOPSIS
-<code>track [-t/-T <em>TIMEOUT</em>] [-o/-a] <em>FILE</em>...</code>
+<code>track [-t|-T <em>TIMEOUT</em>] [-o|-a] <em>FILE</em>...</code>
 
 ### DESCRIPTION
 Pause the script until the file is modified. Modification is deduced from modification time.  
