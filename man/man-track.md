@@ -29,3 +29,14 @@ _`FILE`_ : the file(s) to track
 `0` : if OK (change detected)
 
 `255` : if interrupted while the conditions weren't fulfilled
+
+### EXAMPLES
+```sh
+track -w "*.txt"
+
+track -w "/dev/sd?"
+
+track -w "/dev/sd[a-z]"
+
+track -w "/dev/sd[^a]*"
+```

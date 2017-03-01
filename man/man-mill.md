@@ -2,14 +2,14 @@
 `mill` - run a command in loop
 
 ### SYNOPSIS
-<code>mill [-p <em>PERIOD</em>|-i] [-q|-b|-B] [-T <em>TIMEOUT</em>] [-C <em>CONDITION</em>] <em>COMMAND</em>...</code>
+<code>mill [-p <em>PERIOD</em>|-i] [-q|-b|-B] [-T <em>TIMEOUT</em>] [-F <em>FILE</em>] [-C <em>CONDITION</em>] <em>COMMAND</em>...</code>
 
 ### DESCRIPTION
 Run a command in loop.  
 Each cycle of the loops is composed of several stages :
 - the COMMAND is executed
 - latency stage : wait PERIOD
-- test the condition options (`-T`,`-C`)
+- test the condition options (`-T`, `-F`, `-C`)
 - while any is true, restart from latency stage
 - start a new cycle
 
@@ -22,6 +22,8 @@ _`COMMAND`_ : the command(s) to execute
 
 `-T`, `--timeout` _`TIMEOUT`_ : if the time is up since the beginning of the cycle, go to the next cycle
 
+`-F`, `--track-file` _`FILE`_ : if this file was modified during the current cycle, go to the next cycle; the behavior of this option is similar to [[<code>track --glob</code>|man-track]]
+
 `-C`, `--condition` _`CONDITION`_ : if this command succeeds, go to the next cycle; this command can be used to set arbitrary latency
 
 `-q`, `--quiet` : output only the COMMAND output (default if session is not interactive)
@@ -29,3 +31,6 @@ _`COMMAND`_ : the command(s) to execute
 `-b`, `--unbuffered` : fancy output in real time (default if any condition option specified and session is interactive)
 
 `-B`, `--buffered` : fancy output, printed when the command execution ends (default if no condition option specified and session is interactive)
+
+### SEE ALSO
+[[<code>track</code>|man-track]]
