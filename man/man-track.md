@@ -23,3 +23,9 @@ _`FILE`_ : the file(s) to track
 `-g`, `--glob` : activate post globbing
 
 `-w`, `--wildcard` : alias for `-g`
+
+### EXIT STATUS
+
+`0` : if OK (change detected)
+
+`255` : if interrupted while the conditions weren't fulfilled

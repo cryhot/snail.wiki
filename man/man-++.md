@@ -18,11 +18,20 @@ _`VAR`_ : the incremented variable
 
 _`MIN`_, _`MAX`_ : range boundaries (order does not matter)
 
+### EXIT STATUS
+
+`0` : if OK and no revolution
+
+`1` : if invalid parameters
+
+`2` : if previous value is inconsistent
+
+`255` : if OK and revolution (modular arithmetic)
+
 ### EXAMPLES
 ```sh
 ++ SECOND 59 || ++ MINUTE 59 || ++ HOUR 23
 ```
-
 
 ### SEE ALSO
 [[<code>--</code>|man-‐‐]]
