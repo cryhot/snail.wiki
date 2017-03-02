@@ -16,6 +16,9 @@ Each cycle of the loops is composed of several stages :
     - if any option specified, retart latency stage
 - start a new cycle
 
+The prompt string used when the `--quiet` option is absent can be customized with the variables `MPS1` and `MPS2`.  
+The syntaxe is similar to the syntax of `PS1` and `PS2`.
+
 ### OPTIONS
 _`COMMAND`_ : the command(s) to execute
 
