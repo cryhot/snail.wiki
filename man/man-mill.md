@@ -7,16 +7,19 @@
 ### DESCRIPTION
 Run a command in loop.  
 Each cycle of the loops is composed of several stages :
+- record informations relative to `-T`, `-F`
 - the COMMAND is executed
-- latency stage : wait PERIOD
-- test the condition options (`-T`, `-F`, `-C`)
-- while any is true, restart from latency stage
+- latency stage :
+    - test the condition options (`-T`, `-F`, `-C`)
+    - if any is true, exit latency stage
+    - wait PERIOD
+    - if any option specified, retart latency stage
 - start a new cycle
 
 ### OPTIONS
 _`COMMAND`_ : the command(s) to execute
 
-`-p`, `--period` _`PERIOD`_ : latency between two cycles, in seconds (default 0.2, or 0 if any condition options specified)
+`-p`, `--period` _`PERIOD`_ : latency between two cycles, in seconds (default 0.2)
 
 `-i`, `--instant` : don't wait between cycles (similar to `-p 0`); generally used with `-C` or other
 
