@@ -1,10 +1,13 @@
 ### NAME
+
 `mill` - run a command in loop
 
 ### SYNOPSIS
+
 <code>mill [-p <em>PERIOD</em>|-i] [-q|-b|-B] [-T <em>TIMEOUT</em>] [-F <em>FILE</em>] [-C <em>CONDITION</em>] <em>COMMAND</em>...</code>
 
 ### DESCRIPTION
+
 Run a command in loop.  
 Each cycle of the loops is composed of several stages :
 - record informations relative to `-T`, `-F`
@@ -20,6 +23,7 @@ The prompt string used when the `--quiet` option is absent can be customized wit
 The syntaxe is similar to the syntax of `PS1` and `PS2`.
 
 ### OPTIONS
+
 _`COMMAND`_ : the command(s) to execute
 
 `-p`, `--period` _`PERIOD`_ : latency between two cycles, in seconds (default 0.2)
@@ -39,4 +43,5 @@ _`COMMAND`_ : the command(s) to execute
 `-B`, `--buffered` : fancy output, printed when the command execution ends (default if no condition option specified and session is interactive)
 
 ### SEE ALSO
+
 [[<code>track</code>|man-track]]

@@ -1,15 +1,19 @@
 ### NAME
+
 `track` - pause the script until the file is modified
 
 ### SYNOPSIS
+
 <code>track [-t|-T <em>TIMEOUT</em>] [-o|-a] [-g|-w] <em>FILE</em>...</code>
 
 ### DESCRIPTION
+
 Pause the script until the file is modified. Modification is deduced from modification time.  
 
 When multiple files are tracked, two behaviors are possible : resume the script when one file is modified, or when every file is modified.
 
 ### OPTIONS
+
 _`FILE`_ : the file(s) to track
 
 `-o`, `--or` : only one modification is needed (default behavior)
@@ -31,6 +35,7 @@ _`FILE`_ : the file(s) to track
 `255` : if interrupted while the conditions weren't fulfilled
 
 ### EXAMPLES
+
 ```sh
 track -w "*.txt"
 
