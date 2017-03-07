@@ -9,8 +9,12 @@
 ### DESCRIPTION
 
 Pause the script until the file is modified. Modification is deduced from modification time.  
+If a file does not exists, it is still tracked; creations and deletions of files still count as modifications.  
 
 When multiple files are tracked, two behaviors are possible : resume the script when one file is modified, or when every file is modified.
+
+File name patterns can be matched with the option `-g` (or `-w`), using the same syntax as globbing, which must be activated.  
+The pattern must be quoted, or it will be expanded before given to the function, and `track` won't detect changes like new file creation.  
 
 ### OPTIONS
 
@@ -31,6 +35,8 @@ _`FILE`_ : the file(s) to track
 ### EXIT STATUS
 
 `0` : if OK (change detected)
+
+`1` : if invalid parameters
 
 `255` : if interrupted while the conditions weren't fulfilled
 
