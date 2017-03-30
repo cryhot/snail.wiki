@@ -16,7 +16,7 @@ Each cycle of the loops is composed of several stages :
     - test the condition options (`-T`, `-F`, `-C`)
     - if any is true, exit latency stage
     - wait PERIOD
-    - if any option specified, retart latency stage
+    - if any condition option specified, retart latency stage
 - start a new cycle
 
 The prompt string used when the `--quiet` option is absent can be customized with the variables `MPS1` and `MPS2`.  
