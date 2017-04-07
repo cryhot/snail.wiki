@@ -4,7 +4,7 @@
 
 ### SYNOPSIS
 
-<code>track [-t|-T <em>TIMEOUT</em>] [-o|-a] [-g|-w] <em>FILE</em>...</code>
+<code>track [-t|-T _TIMEOUT_] [-o|-a] [-g|-w] _FILE_...</code>
 
 ### DESCRIPTION
 

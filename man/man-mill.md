@@ -4,7 +4,7 @@
 
 ### SYNOPSIS
 
-<code>mill [-p <em>PERIOD</em>|-i] [-q|-b|-B] [-T <em>TIMEOUT</em>] [-F <em>FILE</em>] [-C <em>CONDITION</em>] <em>COMMAND</em>...</code>
+<code>mill [-p _PERIOD_|-i] [-q|-b|-B] [-T _TIMEOUT_] [-F _FILE_] [-C _CONDITION_] _COMMAND_...</code>
 
 ### DESCRIPTION
 

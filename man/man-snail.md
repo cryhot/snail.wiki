@@ -4,7 +4,7 @@
 
 ### SYNOPSIS
 
-<code>snail [-a|[%]<em>FRAME</em>] [<em>POSITION</em>] [<em>WIDTH</em>]</code>
+<code>snail [-a|[%]_FRAME_] [_POSITION_] [_WIDTH_]</code>
 
 ### DESCRIPTION
 

@@ -4,7 +4,7 @@
 
 ### SYNOPSIS
 
-<code>mmake [-p <em>PERIOD</em>] [<em>OPTION</em>]... [<em>TARGET</em>]... </code>
+<code>mmake [-p _PERIOD_] [_OPTION_]... [_TARGET_]... </code>
 
 ### DESCRIPTION
 

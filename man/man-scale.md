@@ -4,7 +4,7 @@
 
 ### SYNOPSIS
 
-<code>scale <em>VAR</em> [<em>MIN</em>] [<em>MAX</em>]</code>
+<code>scale _VAR_ [_MIN_] [_MAX_]</code>
 
 ### DESCRIPTION
 

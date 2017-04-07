@@ -4,7 +4,7 @@
 
 ### SYNOPSIS
 
-<code>++ <em>VAR</em> [<em>MIN</em>] [<em>MAX</em>]</code>
+<code>++ _VAR_ [_MIN_] [_MAX_]</code>
 
 ### DESCRIPTION
 
