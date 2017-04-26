@@ -5,4 +5,5 @@
 - [[++|man-++]]
 - [[--|man-‐‐]]
 - [[track|man-track]]
+- [[how|man-how]]
 - [[mmake|man-mmake]]
