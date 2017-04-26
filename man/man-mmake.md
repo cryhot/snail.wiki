@@ -9,6 +9,7 @@
 ### DESCRIPTION
 
 Run the `make` command in loop.  
+The loop waits until `make` has something to do. Then the cycle executes, and the exit status is highlighted at the end.  
 
 ### OPTIONS
 
@@ -19,7 +20,8 @@ _`OPTION`_, _`TARGET`_ : arguments given to the `make` command
 ### SEE ALSO
 
 [[<code>mill</code>|man-mill]],
-[<code>make</code>][man make]
+[<code>make</code>][man make],
+[[<code>how</code>|man-how]]
 
 
 
