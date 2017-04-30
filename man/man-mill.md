@@ -44,4 +44,5 @@ _`COMMAND`_ : the command(s) to execute
 
 ### SEE ALSO
 
-[[<code>track</code>|man-track]]
+[[<code>track</code>|man-track]],
+[[<code>mmake</code>|man-mmake]]
