@@ -25,6 +25,10 @@ The syntaxe is similar to the syntax of `PS1` and `PS2`.
 The COMMAND can retrieve its own exit status returned during the last cycle with `$?`. The status is initialized to `0`.  
 The CONDITION command(s) can retrieve the exit status of the current cycle execution of COMMAND with `$?`.  
 
+`mill` handles the `break` and `continue` statements, which interrupt the executed shell command :
+- in the COMMAND, `break` will end the loop, while `continue` will start the latency stage
+- in a CONDITION, beside the interruption of the command, `break` is equivalent to a zero exit status (ends the latency stage), while `continue` is equivalent to a non zero exit status (move on to the next condition)
+
 ### OPTIONS
 
 _`COMMAND`_ : the command(s) to execute
@@ -37,7 +41,7 @@ _`COMMAND`_ : the command(s) to execute
 
 `-F`, `--track-file` _`FILE`_ : if this file was modified during the current cycle, go to the next cycle; the behavior of this option is similar to [[<code>track --glob</code>|man-track]]
 
-`-C`, `--condition` _`CONDITION`_ : if this command succeeds, go to the next cycle; this command can be used to set arbitrary latency
+`-C`, `--condition` _`CONDITION`_ : if this command succeeds, go to the next cycle; this command can be used to set an arbitrary latency
 
 `-q`, `--quiet` : output only the COMMAND output (default if session is not interactive)
 
