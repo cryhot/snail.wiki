@@ -17,7 +17,7 @@ This command returns the exactly same exit status, which make it a transparent c
 
 The pipe-status mode provides more detailed informations, and can be enabled with `-p` (or `-P`).  
 When the pipe-status mode is enabled, `how` can only refers to the last command.  
-The content of `${PIPESTATUS[@]}` will be lost, but the error status is set to the first failure status among the selected pipe commands, or `0` if they are all successful.  
+The content of `${PIPESTATUS[@]}` will be lost, but the exit status is set to the first failure status among the selected pipe commands, or `0` if they are all successful.  
 
 ### OPTIONS
 
@@ -40,5 +40,5 @@ make "${TARGETS[@]}"; how
 # identical to
 how 'make "${TARGETS[@]}"'
 
-javac *.java | head -16; how -p 0
+javac *.java |& head -16; how -p 0
 ```

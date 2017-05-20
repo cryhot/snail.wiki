@@ -8,7 +8,7 @@
 
 ### DESCRIPTION
 
-Run a command in loop.  
+Run a shell command in loop. **The command is executed in the current shell environment.**  
 Each cycle of the loops is composed of several stages :
 - record informations relative to `-T`, `-F`
 - the COMMAND is executed
@@ -21,6 +21,9 @@ Each cycle of the loops is composed of several stages :
 
 The prompt string used when the `--quiet` option is absent can be customized with the variables `MPS1` and `MPS2`.  
 The syntaxe is similar to the syntax of `PS1` and `PS2`.  
+
+The COMMAND can retrieve its own exit status returned during the last cycle with `$?`. The status is initialized to `0`.  
+The CONDITION command(s) can retrieve the exit status of the current cycle execution of COMMAND with `$?`.  
 
 ### OPTIONS
 
