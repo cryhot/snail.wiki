@@ -25,4 +25,6 @@ _`MIN`_, _`MAX`_ : scale boundaries (order does not matter)
 
 `1` : if invalid parameters
 
+`2` : if the scale cannot be spawned
+
 `3` : if a new scale cannot be created because there are already too many scales
