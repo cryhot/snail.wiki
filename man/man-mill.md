@@ -4,7 +4,7 @@
 
 ### SYNOPSIS
 
-<code>mill [-p _PERIOD_|-i] [-q|-b|-B] [-T _TIMEOUT_] [-F _FILE_] [-C _CONDITION_] _COMMAND_...</code>
+<code>mill [-p _PERIOD_|-i] [-q|-b|-B] [-M] [-T _TIMEOUT_] [-F _FILE_] [-C _CONDITION_] _COMMAND_...</code>
 
 ### DESCRIPTION
 
@@ -13,7 +13,7 @@ Each cycle of the loops is composed of several stages :
 - record informations relative to `-T`, `-F`
 - the COMMAND is executed
 - latency stage :
-    - test the condition options (`-T`, `-F`, `-C`)
+    - test the condition options (`-M`, `-T`, `-F`, `-C`)
     - if any is true, exit latency stage
     - wait PERIOD
     - if any condition option specified, retart latency stage
@@ -36,6 +36,8 @@ _`COMMAND`_ : the command(s) to execute
 `-p`, `--period` _`PERIOD`_ : latency between two cycles, in seconds (default 0.2)
 
 `-i`, `--instant` : don't wait between cycles (similar to `-p 0`); generally used with `-C` or other
+
+`-M`, `--manual` : wait for the user to press `[ENTER]`
 
 `-T`, `--timeout` _`TIMEOUT`_ : if the time is up since the beginning of the cycle, go to the next cycle
 
