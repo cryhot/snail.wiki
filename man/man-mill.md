@@ -41,7 +41,7 @@ _`COMMAND`_ : the command(s) to execute
 
 `-T`, `--timeout` _`TIMEOUT`_ : if the time is up since the beginning of the cycle, go to the next cycle
 
-`-F`, `--track-file` _`FILE`_ : if this file was modified during the current cycle, go to the next cycle; the behavior of this option is similar to [[<code>track --glob</code>|man-track]]
+`-F`, `--track-file` _`FILE`_ : if this file was modified during the current cycle, go to the next cycle; the behavior of this option is similar to [`track --glob`][man track]
 
 `-C`, `--condition` _`CONDITION`_ : if this command succeeds, go to the next cycle; this command can be used to set an arbitrary latency
 
@@ -53,5 +53,10 @@ _`COMMAND`_ : the command(s) to execute
 
 ### SEE ALSO
 
-[[<code>track</code>|man-track]],
-[[<code>mmake</code>|man-mmake]]
+[`track`][man track],
+[`mmake`][man mmake]
+
+
+
+[man track]: man-track
+[man mmake]: man-mmake

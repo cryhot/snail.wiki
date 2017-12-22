@@ -40,4 +40,8 @@ _`MIN`_, _`MAX`_ : range boundaries (order does not matter)
 
 ### SEE ALSO
 
-[[<code>--</code>|man-‐‐]]
+[`--`][man --]
+
+
+
+[man --]: man-‐‐

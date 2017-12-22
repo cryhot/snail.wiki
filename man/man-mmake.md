@@ -17,10 +17,13 @@ _`OPTION`_, _`TARGET`_ : arguments given to the `make` command
 
 ### SEE ALSO
 
-[[<code>mill</code>|man-mill]],
-[<code>make</code>][man make],
-[[<code>how</code>|man-how]]
+[`mill`][man mill],
+[`make`][man make],
+[`how`][man how]
 
 
+
+[man mill]: man-mill
+[man how]:  man-how
 
 [man make]: https://linux.die.net/man/1/make
