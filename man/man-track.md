@@ -11,10 +11,11 @@
 Pause the script until the file is modified. Modification is deduced from modification time.  
 If a file does not exists, it is still tracked; creations and deletions of files still count as modifications.  
 
-When multiple files are tracked, two behaviors are possible : resume the script when one file is modified, or when every file is modified.
+When multiple files are tracked, two behaviors are possible : resume the script when one file has been modified (OR mode), or when each file has been modified (AND mode).
 
-File name patterns can be matched with the option `-g` (or `-w`), using the same syntax as globbing, which must be activated.  
+File name patterns can be matched with the option `-g` (or `-w`), using the same syntax as globbing, which must be activated (see [<code>set +f</code>][man shopt] and [<code>shopt</code>][man shopt]).  
 The pattern must be quoted, or it will be expanded before given to the function, and `track` won't detect changes like new file creation.  
+In combination with AND mode, the list of files that must be modified is the expansion of the pattern at the start of the execution.  
 
 ### OPTIONS
 
@@ -51,3 +52,8 @@ track -w "/dev/sd[a-z]"
 
 track -w "/dev/sd[^a]*"
 ```
+
+
+
+[man set]:   http://linuxcommand.org/lc3_man_pages/seth.html
+[man shopt]: https://www.gnu.org/software/bash/manual/html_node/The-Shopt-Builtin.html
