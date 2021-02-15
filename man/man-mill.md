@@ -4,16 +4,16 @@
 
 ### SYNOPSIS
 
-<code>mill [-p _PERIOD_|-i] [-q|-b|-B] [-M] [-T _TIMEOUT_] [-F _FILE_] [-C _CONDITION_] _COMMAND_...</code>
+<code>mill [-p _PERIOD_|-i] [-q|-b|-B] [-M] [-T _TIMEOUT_] [-F _FILE_] [-G] [-C _CONDITION_] _COMMAND_...</code>
 
 ### DESCRIPTION
 
 Run a shell command in loop. **The command is executed in the current shell environment.**  
 Each cycle of the loops is composed of several stages :
-- record information relative to `-T`, `-F`
+- record information relative to `-T`, `-F`, `-G`
 - the COMMAND is executed
 - latency stage :
-    - test the condition options (`-M`, `-T`, `-F`, `-C`)
+    - test the condition options (`-M`, `-T`, `-F`, `-G`, `-C`)
     - if any is true, exit latency stage
     - wait PERIOD
     - if any condition option specified, restart latency stage
@@ -42,6 +42,8 @@ _`COMMAND`_ : the command(s) to execute, evaluated with `eval`
 `-T`, `--timeout` _`TIMEOUT`_ : if the time is up since the beginning of the cycle, go to the next cycle
 
 `-F`, `--track-file` _`FILE`_ : if this file was modified during the current cycle, go to the next cycle; globbing is activated (as for [`track --glob`][man track]) and patterns are separated by `|`, allowing to specify multiple files within one argument
+
+`-G`, `--track-command-files` : `mill -G -- COMMAND` is roughly equivalent to `mill -F COMMAND -- COMMAND`; all command arguments are added to the list of tracked files
 
 `-C`, `--condition` _`CONDITION`_ : if this command succeeds, go to the next cycle; this command can be used to set an arbitrary latency
 
