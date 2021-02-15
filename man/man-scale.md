@@ -15,7 +15,7 @@ There is a limit for how many scales could be created (16 scales per terminal ma
 
 ### OPTIONS
 
-_`VAR`_ : the controled variable
+_`VAR`_ : the controlled variable
 
 _`MIN`_, _`MAX`_ : scale boundaries (order does not matter)
 

@@ -15,13 +15,13 @@ When the status is _FAILURE_ and the exit status differs from `1`, the exit stat
 
 This command returns the exactly same exit status, which make it a transparent command.  
 
-The pipe-status mode provides more detailed informations, and can be enabled with `-p` (or `-P`).  
+The pipe-status mode provides more detailed information, and can be enabled with `-p` (or `-P`).  
 When the pipe-status mode is enabled, `how` can only refers to the last command.  
 The content of `${PIPESTATUS[@]}` will be lost, but the exit status is set to the first failure status among the selected pipe commands, or `0` if they are all successful.  
 
 ### OPTIONS
 
-_`COMMAND`_ : the command(s) to execute (facultative)
+_`COMMAND`_ : the command(s) to execute (optional)
 
 `-p`, `--pipe-status` _`INDEX`_ : show the status of the `INDEX`-th command in a line of piped commands. If `INDEX` is a negative number, start counting from the end. If `INDEX` is `@`, all the piped commands are selected.
 
